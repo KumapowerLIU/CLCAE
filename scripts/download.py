@@ -29,22 +29,25 @@ def verify(path, expected):
     print(f"Verified {path}  {expected}", flush=True)
 
 
-def download(domain, directory, check_only=False):
+def download(domain, directory, check_only=False, source="hf"):
     name, drive_id, digest = MODELS[domain]
     path = directory / name
     if path.exists() or check_only:
         verify(path, digest)
         return
     directory.mkdir(parents=True, exist_ok=True)
-    url = f"https://drive.usercontent.google.com/download?export=download&id={drive_id}&confirm=t"
+    if source == "hf":
+        url = f"https://huggingface.co/KumaPower/CLCAE/resolve/main/{name}"
+    else:
+        url = (
+            f"https://drive.usercontent.google.com/download?export=download&id={drive_id}&confirm=t"
+        )
     tmp = path.with_suffix(".pt.part")
-    print(f"Downloading {name} from the authors' Google Drive", flush=True)
+    print(f"Downloading {name} from {url}", flush=True)
     try:
         with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=90) as response:
             if "html" in response.headers.get_content_type():
-                raise RuntimeError(
-                    f"Google Drive returned a web page. Download {name} via the README."
-                )
+                raise RuntimeError(f"The host returned a web page. Download {name} via the README.")
             with tmp.open("wb") as file:
                 while block := response.read(2**22):
                     file.write(block)
@@ -59,6 +62,7 @@ if __name__ == "__main__":
     parser.add_argument("domain", choices=[*MODELS, "all"])
     parser.add_argument("--weights-dir", type=Path, default=Path("weights"))
     parser.add_argument("--verify-only", action="store_true")
+    parser.add_argument("--source", choices=("hf", "drive"), default="hf")
     args = parser.parse_args()
     for domain in MODELS if args.domain == "all" else [args.domain]:
-        download(domain, args.weights_dir, args.verify_only)
+        download(domain, args.weights_dir, args.verify_only, args.source)

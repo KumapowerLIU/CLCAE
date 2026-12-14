@@ -8,6 +8,8 @@
 [Hongyu Liu](https://github.com/KumapowerLIU)¹ · [Yibing Song](https://ybsong00.github.io/)² · [Qifeng Chen](https://cqf.io/)¹<br>
 <sub>¹ HKUST &nbsp; ² AI³ Institute, Fudan University</sub>
 
+[**Try CLCAE Studio**](https://huggingface.co/spaces/KumaPower/CLCAE-Studio) &nbsp; · &nbsp; [**Pretrained models**](https://huggingface.co/KumaPower/CLCAE) &nbsp; · &nbsp; [**Original 2023 code**](https://github.com/KumapowerLIU/CLCAE/tree/legacy)
+
 [Paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Liu_Delving_StyleGAN_Inversion_for_Image_Editing_A_Foundation_Latent_Space_CVPR_2023_paper.pdf) &nbsp; · &nbsp; [Project](https://kumapowerliu.github.io/CLCAE/) &nbsp; · &nbsp; [Talk](https://www.youtube.com/watch?v=hsB9Wv50dm0) &nbsp; · &nbsp; [Quick start](#quick-start) &nbsp; · &nbsp; [Training](docs/training.md) &nbsp; · &nbsp; [Verification](docs/verification.md)
 
 </div>
@@ -26,9 +28,13 @@ CLCAE finds an editable starting point in **W**, then predicts layer-specific re
 
 ## Quick start
 
+[Open the online editor](https://huggingface.co/spaces/KumaPower/CLCAE-Studio) to try both models without installing anything. The Space runs on CPU. For local use, follow the steps below.
+
 Use Python 3.10+ with a matching PyTorch and torchvision installation. For GPU inference, install the CUDA toolkit with `nvcc` and a C++ compiler. The first CUDA call builds the StyleGAN2 extensions. The reference environment used PyTorch 2.6 and CUDA 12.4.
 
 ```bash
+git clone https://github.com/KumapowerLIU/CLCAE.git
+cd CLCAE
 python -m pip install -e '.[demo]'
 python scripts/download.py all
 python app.py
@@ -38,12 +44,12 @@ Open the local address printed by Gradio. Choose a model, upload an image or sel
 
 ### Checkpoints
 
-| Model | Recommended input | Native output | Original download |
-| --- | --- | --- | --- |
-| `ffhq` | One aligned, square portrait | 1024 × 1024 | [best_model_face2.pt](https://drive.google.com/file/d/1gCsF8mHxjhExswCchz7UpXfe-NvAhIm9/view?usp=sharing) |
-| `car` | A 4∶3 photo of the full car | 512 × 384 | [best_model_car.pt](https://drive.google.com/file/d/1pd8M8CZoZWx_YkJzXTSJsCk-J41dtGmt/view?usp=sharing) |
+| Model | Recommended input | Native output | Hugging Face | Mirror |
+| --- | --- | --- | --- | --- |
+| `ffhq` | One aligned, square portrait | 1024 × 1024 | [best_model_face2.pt](https://huggingface.co/KumaPower/CLCAE/resolve/main/best_model_face2.pt) | [Google Drive](https://drive.google.com/file/d/1gCsF8mHxjhExswCchz7UpXfe-NvAhIm9/view?usp=sharing) |
+| `car` | A 4∶3 photo of the full car | 512 × 384 | [best_model_car.pt](https://huggingface.co/KumaPower/CLCAE/resolve/main/best_model_car.pt) | [Google Drive](https://drive.google.com/file/d/1pd8M8CZoZWx_YkJzXTSJsCk-J41dtGmt/view?usp=sharing) |
 
-Use `python scripts/download.py ffhq` or `car` for one domain. For manual installation, save the files in `weights/` and run `python scripts/download.py all --verify-only` to check SHA-256. Set `CLCAE_WEIGHTS` to point the editor and CLI to another directory. The means, directions and PCA bases are [included](clcae/assets).
+Use `python scripts/download.py ffhq` or `python scripts/download.py car` for one domain. Add `--source drive` to use the original Google Drive mirror. For manual installation, save the files in `weights/` and run `python scripts/download.py all --verify-only` to check SHA-256. Set `CLCAE_WEIGHTS` to point the editor and CLI to another directory. The means, directions and PCA bases are [included](clcae/assets).
 
 ### Command line
 
