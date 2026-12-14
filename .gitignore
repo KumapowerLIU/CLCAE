@@ -133,3 +133,12 @@ dmypy.json
 .idea
 checkpoints
 jizhi_task_scripts
+# Local data, released weights, runtime artifacts
+/weights/
+/runs/
+/data/
+/checkpoints/
+/outputs/
+/.venv/
+.ruff_cache/
+*.so

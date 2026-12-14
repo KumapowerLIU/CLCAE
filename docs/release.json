@@ -1,0 +1,1655 @@
+{
+  "device": "NVIDIA H100 80GB HBM3",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "precision": "fp32",
+  "deterministic": true,
+  "batch": 1,
+  "reference": "55986ea75577a48a50e5f57302009dafbc0d8919",
+  "ffhq": {
+    "checkpoint": "best_model_face2.pt",
+    "sha256": "5ccc8bbf3dd956abc71495472051430cf880dc4af2811660b2280d3c1ab0e364",
+    "strict_keys": 1062,
+    "images": [
+      {
+        "input": "01.png",
+        "sha256": "94a8a7de49d159f7dddd19f54180fa8e22cbe1ca49ef27ad1c078bfa480be90d",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "age_-3": 0.0,
+          "age_-2": 0.0,
+          "age_-1": 0.0,
+          "age_+1": 0.0,
+          "age_+2": 0.0,
+          "age_+3": 0.0,
+          "smile_-3": 0.0,
+          "smile_-2": 0.0,
+          "smile_-1": 0.0,
+          "smile_+1": 0.0,
+          "smile_+2": 0.0,
+          "smile_+3": 0.0,
+          "pose_-3": 0.0,
+          "pose_-2": 0.0,
+          "pose_-1": 0.0,
+          "pose_+1": 0.0,
+          "pose_+2": 0.0,
+          "pose_+3": 0.0,
+          "eyes": 0.0,
+          "beard": 0.0,
+          "lip": 0.0,
+          "white_hair": 0.0
+        },
+        "previews": {
+          "base": {
+            "max": 1,
+            "different": 46,
+            "total": 3145728
+          },
+          "age_-3": {
+            "max": 1,
+            "different": 65,
+            "total": 3145728
+          },
+          "age_-2": {
+            "max": 1,
+            "different": 65,
+            "total": 3145728
+          },
+          "age_-1": {
+            "max": 1,
+            "different": 64,
+            "total": 3145728
+          },
+          "age_+1": {
+            "max": 1,
+            "different": 72,
+            "total": 3145728
+          },
+          "age_+2": {
+            "max": 1,
+            "different": 77,
+            "total": 3145728
+          },
+          "age_+3": {
+            "max": 1,
+            "different": 64,
+            "total": 3145728
+          },
+          "smile_-3": {
+            "max": 1,
+            "different": 59,
+            "total": 3145728
+          },
+          "smile_-2": {
+            "max": 1,
+            "different": 75,
+            "total": 3145728
+          },
+          "smile_-1": {
+            "max": 1,
+            "different": 66,
+            "total": 3145728
+          },
+          "smile_+1": {
+            "max": 1,
+            "different": 75,
+            "total": 3145728
+          },
+          "smile_+2": {
+            "max": 1,
+            "different": 61,
+            "total": 3145728
+          },
+          "smile_+3": {
+            "max": 1,
+            "different": 72,
+            "total": 3145728
+          },
+          "pose_-3": {
+            "max": 1,
+            "different": 67,
+            "total": 3145728
+          },
+          "pose_-2": {
+            "max": 1,
+            "different": 68,
+            "total": 3145728
+          },
+          "pose_-1": {
+            "max": 1,
+            "different": 60,
+            "total": 3145728
+          },
+          "pose_+1": {
+            "max": 1,
+            "different": 67,
+            "total": 3145728
+          },
+          "pose_+2": {
+            "max": 1,
+            "different": 72,
+            "total": 3145728
+          },
+          "pose_+3": {
+            "max": 1,
+            "different": 52,
+            "total": 3145728
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "02.png",
+        "sha256": "b2b4b9691699073ec5119cdbe862ebca391b6edd45eb2ab4b660264b443d7258",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "age_-3": 0.0,
+          "age_-2": 0.0,
+          "age_-1": 0.0,
+          "age_+1": 0.0,
+          "age_+2": 0.0,
+          "age_+3": 0.0,
+          "smile_-3": 0.0,
+          "smile_-2": 0.0,
+          "smile_-1": 0.0,
+          "smile_+1": 0.0,
+          "smile_+2": 0.0,
+          "smile_+3": 0.0,
+          "pose_-3": 0.0,
+          "pose_-2": 0.0,
+          "pose_-1": 0.0,
+          "pose_+1": 0.0,
+          "pose_+2": 0.0,
+          "pose_+3": 0.0,
+          "eyes": 0.0,
+          "beard": 0.0,
+          "lip": 0.0,
+          "white_hair": 0.0
+        },
+        "previews": {
+          "base": {
+            "max": 1,
+            "different": 71,
+            "total": 3145728
+          },
+          "age_-3": {
+            "max": 1,
+            "different": 83,
+            "total": 3145728
+          },
+          "age_-2": {
+            "max": 1,
+            "different": 82,
+            "total": 3145728
+          },
+          "age_-1": {
+            "max": 1,
+            "different": 51,
+            "total": 3145728
+          },
+          "age_+1": {
+            "max": 1,
+            "different": 75,
+            "total": 3145728
+          },
+          "age_+2": {
+            "max": 1,
+            "different": 76,
+            "total": 3145728
+          },
+          "age_+3": {
+            "max": 1,
+            "different": 74,
+            "total": 3145728
+          },
+          "smile_-3": {
+            "max": 1,
+            "different": 77,
+            "total": 3145728
+          },
+          "smile_-2": {
+            "max": 1,
+            "different": 65,
+            "total": 3145728
+          },
+          "smile_-1": {
+            "max": 1,
+            "different": 46,
+            "total": 3145728
+          },
+          "smile_+1": {
+            "max": 1,
+            "different": 81,
+            "total": 3145728
+          },
+          "smile_+2": {
+            "max": 1,
+            "different": 82,
+            "total": 3145728
+          },
+          "smile_+3": {
+            "max": 1,
+            "different": 77,
+            "total": 3145728
+          },
+          "pose_-3": {
+            "max": 1,
+            "different": 81,
+            "total": 3145728
+          },
+          "pose_-2": {
+            "max": 1,
+            "different": 68,
+            "total": 3145728
+          },
+          "pose_-1": {
+            "max": 1,
+            "different": 63,
+            "total": 3145728
+          },
+          "pose_+1": {
+            "max": 1,
+            "different": 100,
+            "total": 3145728
+          },
+          "pose_+2": {
+            "max": 1,
+            "different": 91,
+            "total": 3145728
+          },
+          "pose_+3": {
+            "max": 1,
+            "different": 78,
+            "total": 3145728
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "03.png",
+        "sha256": "b5e08e3c0b91ee74597cafb465631dccd4b1dfcc3b5fcbaa24729d82dc895560",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "age_-3": 0.0,
+          "age_-2": 0.0,
+          "age_-1": 0.0,
+          "age_+1": 0.0,
+          "age_+2": 0.0,
+          "age_+3": 0.0,
+          "smile_-3": 0.0,
+          "smile_-2": 0.0,
+          "smile_-1": 0.0,
+          "smile_+1": 0.0,
+          "smile_+2": 0.0,
+          "smile_+3": 0.0,
+          "pose_-3": 0.0,
+          "pose_-2": 0.0,
+          "pose_-1": 0.0,
+          "pose_+1": 0.0,
+          "pose_+2": 0.0,
+          "pose_+3": 0.0,
+          "eyes": 0.0,
+          "beard": 0.0,
+          "lip": 0.0,
+          "white_hair": 0.0
+        },
+        "previews": {
+          "base": {
+            "max": 1,
+            "different": 58,
+            "total": 3145728
+          },
+          "age_-3": {
+            "max": 1,
+            "different": 82,
+            "total": 3145728
+          },
+          "age_-2": {
+            "max": 1,
+            "different": 85,
+            "total": 3145728
+          },
+          "age_-1": {
+            "max": 1,
+            "different": 96,
+            "total": 3145728
+          },
+          "age_+1": {
+            "max": 1,
+            "different": 84,
+            "total": 3145728
+          },
+          "age_+2": {
+            "max": 1,
+            "different": 89,
+            "total": 3145728
+          },
+          "age_+3": {
+            "max": 1,
+            "different": 100,
+            "total": 3145728
+          },
+          "smile_-3": {
+            "max": 1,
+            "different": 104,
+            "total": 3145728
+          },
+          "smile_-2": {
+            "max": 1,
+            "different": 80,
+            "total": 3145728
+          },
+          "smile_-1": {
+            "max": 1,
+            "different": 73,
+            "total": 3145728
+          },
+          "smile_+1": {
+            "max": 1,
+            "different": 89,
+            "total": 3145728
+          },
+          "smile_+2": {
+            "max": 1,
+            "different": 84,
+            "total": 3145728
+          },
+          "smile_+3": {
+            "max": 1,
+            "different": 92,
+            "total": 3145728
+          },
+          "pose_-3": {
+            "max": 1,
+            "different": 101,
+            "total": 3145728
+          },
+          "pose_-2": {
+            "max": 1,
+            "different": 79,
+            "total": 3145728
+          },
+          "pose_-1": {
+            "max": 1,
+            "different": 84,
+            "total": 3145728
+          },
+          "pose_+1": {
+            "max": 1,
+            "different": 69,
+            "total": 3145728
+          },
+          "pose_+2": {
+            "max": 1,
+            "different": 93,
+            "total": 3145728
+          },
+          "pose_+3": {
+            "max": 1,
+            "different": 103,
+            "total": 3145728
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "04.png",
+        "sha256": "c5d1b609615fe9759074b3f99a83756c1c99f383f87e8581e5ec8a804969d7eb",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "age_-3": 0.0,
+          "age_-2": 0.0,
+          "age_-1": 0.0,
+          "age_+1": 0.0,
+          "age_+2": 0.0,
+          "age_+3": 0.0,
+          "smile_-3": 0.0,
+          "smile_-2": 0.0,
+          "smile_-1": 0.0,
+          "smile_+1": 0.0,
+          "smile_+2": 0.0,
+          "smile_+3": 0.0,
+          "pose_-3": 0.0,
+          "pose_-2": 0.0,
+          "pose_-1": 0.0,
+          "pose_+1": 0.0,
+          "pose_+2": 0.0,
+          "pose_+3": 0.0,
+          "eyes": 0.0,
+          "beard": 0.0,
+          "lip": 0.0,
+          "white_hair": 0.0
+        },
+        "previews": {
+          "base": {
+            "max": 1,
+            "different": 70,
+            "total": 3145728
+          },
+          "age_-3": {
+            "max": 1,
+            "different": 71,
+            "total": 3145728
+          },
+          "age_-2": {
+            "max": 1,
+            "different": 72,
+            "total": 3145728
+          },
+          "age_-1": {
+            "max": 1,
+            "different": 81,
+            "total": 3145728
+          },
+          "age_+1": {
+            "max": 1,
+            "different": 102,
+            "total": 3145728
+          },
+          "age_+2": {
+            "max": 1,
+            "different": 83,
+            "total": 3145728
+          },
+          "age_+3": {
+            "max": 1,
+            "different": 94,
+            "total": 3145728
+          },
+          "smile_-3": {
+            "max": 1,
+            "different": 84,
+            "total": 3145728
+          },
+          "smile_-2": {
+            "max": 1,
+            "different": 58,
+            "total": 3145728
+          },
+          "smile_-1": {
+            "max": 1,
+            "different": 80,
+            "total": 3145728
+          },
+          "smile_+1": {
+            "max": 1,
+            "different": 80,
+            "total": 3145728
+          },
+          "smile_+2": {
+            "max": 1,
+            "different": 78,
+            "total": 3145728
+          },
+          "smile_+3": {
+            "max": 1,
+            "different": 85,
+            "total": 3145728
+          },
+          "pose_-3": {
+            "max": 1,
+            "different": 84,
+            "total": 3145728
+          },
+          "pose_-2": {
+            "max": 1,
+            "different": 66,
+            "total": 3145728
+          },
+          "pose_-1": {
+            "max": 1,
+            "different": 80,
+            "total": 3145728
+          },
+          "pose_+1": {
+            "max": 1,
+            "different": 67,
+            "total": 3145728
+          },
+          "pose_+2": {
+            "max": 1,
+            "different": 83,
+            "total": 3145728
+          },
+          "pose_+3": {
+            "max": 1,
+            "different": 85,
+            "total": 3145728
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "05.png",
+        "sha256": "c6e1fa11678ff8e03d6051adcffde9219e69d52b004c14c6f8b3c01e1e39bbfc",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "age_-3": 0.0,
+          "age_-2": 0.0,
+          "age_-1": 0.0,
+          "age_+1": 0.0,
+          "age_+2": 0.0,
+          "age_+3": 0.0,
+          "smile_-3": 0.0,
+          "smile_-2": 0.0,
+          "smile_-1": 0.0,
+          "smile_+1": 0.0,
+          "smile_+2": 0.0,
+          "smile_+3": 0.0,
+          "pose_-3": 0.0,
+          "pose_-2": 0.0,
+          "pose_-1": 0.0,
+          "pose_+1": 0.0,
+          "pose_+2": 0.0,
+          "pose_+3": 0.0,
+          "eyes": 0.0,
+          "beard": 0.0,
+          "lip": 0.0,
+          "white_hair": 0.0
+        },
+        "previews": {
+          "base": {
+            "max": 1,
+            "different": 69,
+            "total": 3145728
+          },
+          "age_-3": {
+            "max": 1,
+            "different": 61,
+            "total": 3145728
+          },
+          "age_-2": {
+            "max": 1,
+            "different": 69,
+            "total": 3145728
+          },
+          "age_-1": {
+            "max": 1,
+            "different": 65,
+            "total": 3145728
+          },
+          "age_+1": {
+            "max": 1,
+            "different": 54,
+            "total": 3145728
+          },
+          "age_+2": {
+            "max": 1,
+            "different": 64,
+            "total": 3145728
+          },
+          "age_+3": {
+            "max": 1,
+            "different": 63,
+            "total": 3145728
+          },
+          "smile_-3": {
+            "max": 1,
+            "different": 87,
+            "total": 3145728
+          },
+          "smile_-2": {
+            "max": 1,
+            "different": 62,
+            "total": 3145728
+          },
+          "smile_-1": {
+            "max": 1,
+            "different": 66,
+            "total": 3145728
+          },
+          "smile_+1": {
+            "max": 1,
+            "different": 58,
+            "total": 3145728
+          },
+          "smile_+2": {
+            "max": 1,
+            "different": 75,
+            "total": 3145728
+          },
+          "smile_+3": {
+            "max": 1,
+            "different": 82,
+            "total": 3145728
+          },
+          "pose_-3": {
+            "max": 1,
+            "different": 88,
+            "total": 3145728
+          },
+          "pose_-2": {
+            "max": 1,
+            "different": 58,
+            "total": 3145728
+          },
+          "pose_-1": {
+            "max": 1,
+            "different": 83,
+            "total": 3145728
+          },
+          "pose_+1": {
+            "max": 1,
+            "different": 70,
+            "total": 3145728
+          },
+          "pose_+2": {
+            "max": 1,
+            "different": 66,
+            "total": 3145728
+          },
+          "pose_+3": {
+            "max": 1,
+            "different": 81,
+            "total": 3145728
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "06.png",
+        "sha256": "f1d1aaf28ff3ce7eb7a2a98316bc818a02acf097357d9e8a8cddff1df8bf4e36",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "age_-3": 0.0,
+          "age_-2": 0.0,
+          "age_-1": 0.0,
+          "age_+1": 0.0,
+          "age_+2": 0.0,
+          "age_+3": 0.0,
+          "smile_-3": 0.0,
+          "smile_-2": 0.0,
+          "smile_-1": 0.0,
+          "smile_+1": 0.0,
+          "smile_+2": 0.0,
+          "smile_+3": 0.0,
+          "pose_-3": 0.0,
+          "pose_-2": 0.0,
+          "pose_-1": 0.0,
+          "pose_+1": 0.0,
+          "pose_+2": 0.0,
+          "pose_+3": 0.0,
+          "eyes": 0.0,
+          "beard": 0.0,
+          "lip": 0.0,
+          "white_hair": 0.0
+        },
+        "previews": {
+          "base": {
+            "max": 1,
+            "different": 37,
+            "total": 3145728
+          },
+          "age_-3": {
+            "max": 1,
+            "different": 52,
+            "total": 3145728
+          },
+          "age_-2": {
+            "max": 1,
+            "different": 62,
+            "total": 3145728
+          },
+          "age_-1": {
+            "max": 1,
+            "different": 56,
+            "total": 3145728
+          },
+          "age_+1": {
+            "max": 1,
+            "different": 55,
+            "total": 3145728
+          },
+          "age_+2": {
+            "max": 1,
+            "different": 60,
+            "total": 3145728
+          },
+          "age_+3": {
+            "max": 1,
+            "different": 62,
+            "total": 3145728
+          },
+          "smile_-3": {
+            "max": 1,
+            "different": 60,
+            "total": 3145728
+          },
+          "smile_-2": {
+            "max": 1,
+            "different": 34,
+            "total": 3145728
+          },
+          "smile_-1": {
+            "max": 1,
+            "different": 65,
+            "total": 3145728
+          },
+          "smile_+1": {
+            "max": 1,
+            "different": 48,
+            "total": 3145728
+          },
+          "smile_+2": {
+            "max": 1,
+            "different": 41,
+            "total": 3145728
+          },
+          "smile_+3": {
+            "max": 1,
+            "different": 59,
+            "total": 3145728
+          },
+          "pose_-3": {
+            "max": 1,
+            "different": 45,
+            "total": 3145728
+          },
+          "pose_-2": {
+            "max": 1,
+            "different": 72,
+            "total": 3145728
+          },
+          "pose_-1": {
+            "max": 1,
+            "different": 56,
+            "total": 3145728
+          },
+          "pose_+1": {
+            "max": 1,
+            "different": 52,
+            "total": 3145728
+          },
+          "pose_+2": {
+            "max": 1,
+            "different": 53,
+            "total": 3145728
+          },
+          "pose_+3": {
+            "max": 1,
+            "different": 42,
+            "total": 3145728
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ]
+  },
+  "car": {
+    "checkpoint": "best_model_car.pt",
+    "sha256": "c620ea7c7e9a82ec4488815d4a472a9907e240221b00bc49ede605df524eec7f",
+    "strict_keys": 988,
+    "images": [
+      {
+        "input": "01_hyperstyle_silver_convertible.jpg",
+        "sha256": "b9aadea0a6e750e3bdc38310049bd8dd0819c245fec3105ea4807e2dd7a6390a",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "view_neg": 0.0,
+          "view_neg_half": 0.0,
+          "view_pos": 0.0,
+          "view_pos_half": 0.0,
+          "color": 0.0,
+          "color_half": 0.0,
+          "cube": 0.0,
+          "cube_half": 0.0,
+          "grass": 0.0,
+          "grass_half": 0.0
+        },
+        "previews": {
+          "w": {
+            "max": 1,
+            "different": 14,
+            "total": 589824
+          },
+          "wplus": {
+            "max": 1,
+            "different": 25,
+            "total": 589824
+          },
+          "base": {
+            "max": 1,
+            "different": 18,
+            "total": 589824
+          },
+          "view_neg": {
+            "max": 1,
+            "different": 22,
+            "total": 589824
+          },
+          "view_neg_half": {
+            "max": 1,
+            "different": 21,
+            "total": 589824
+          },
+          "view_pos": {
+            "max": 1,
+            "different": 20,
+            "total": 589824
+          },
+          "view_pos_half": {
+            "max": 1,
+            "different": 23,
+            "total": 589824
+          },
+          "color": {
+            "max": 1,
+            "different": 20,
+            "total": 589824
+          },
+          "color_half": {
+            "max": 1,
+            "different": 25,
+            "total": 589824
+          },
+          "cube": {
+            "max": 1,
+            "different": 30,
+            "total": 589824
+          },
+          "cube_half": {
+            "max": 1,
+            "different": 22,
+            "total": 589824
+          },
+          "grass": {
+            "max": 1,
+            "different": 17,
+            "total": 589824
+          },
+          "grass_half": {
+            "max": 1,
+            "different": 23,
+            "total": 589824
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "02_restyle_red_coupe.jpg",
+        "sha256": "0fb18938073fea0c247914536dffd5485fc98efe8af65808ebf78497ef62e209",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "view_neg": 0.0,
+          "view_neg_half": 0.0,
+          "view_pos": 0.0,
+          "view_pos_half": 0.0,
+          "color": 0.0,
+          "color_half": 0.0,
+          "cube": 0.0,
+          "cube_half": 0.0,
+          "grass": 0.0,
+          "grass_half": 0.0
+        },
+        "previews": {
+          "w": {
+            "max": 1,
+            "different": 24,
+            "total": 589824
+          },
+          "wplus": {
+            "max": 1,
+            "different": 24,
+            "total": 589824
+          },
+          "base": {
+            "max": 1,
+            "different": 12,
+            "total": 589824
+          },
+          "view_neg": {
+            "max": 1,
+            "different": 33,
+            "total": 589824
+          },
+          "view_neg_half": {
+            "max": 1,
+            "different": 25,
+            "total": 589824
+          },
+          "view_pos": {
+            "max": 1,
+            "different": 21,
+            "total": 589824
+          },
+          "view_pos_half": {
+            "max": 1,
+            "different": 20,
+            "total": 589824
+          },
+          "color": {
+            "max": 1,
+            "different": 21,
+            "total": 589824
+          },
+          "color_half": {
+            "max": 1,
+            "different": 22,
+            "total": 589824
+          },
+          "cube": {
+            "max": 1,
+            "different": 28,
+            "total": 589824
+          },
+          "cube_half": {
+            "max": 1,
+            "different": 32,
+            "total": 589824
+          },
+          "grass": {
+            "max": 1,
+            "different": 20,
+            "total": 589824
+          },
+          "grass_half": {
+            "max": 1,
+            "different": 23,
+            "total": 589824
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "03_e4e_silver_suv.jpg",
+        "sha256": "af9ae6cf3de915459ec1e339a7c8d7549a926d1dc3f32b14b8cee82f1a2433ab",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "view_neg": 0.0,
+          "view_neg_half": 0.0,
+          "view_pos": 0.0,
+          "view_pos_half": 0.0,
+          "color": 0.0,
+          "color_half": 0.0,
+          "cube": 0.0,
+          "cube_half": 0.0,
+          "grass": 0.0,
+          "grass_half": 0.0
+        },
+        "previews": {
+          "w": {
+            "max": 1,
+            "different": 19,
+            "total": 589824
+          },
+          "wplus": {
+            "max": 1,
+            "different": 21,
+            "total": 589824
+          },
+          "base": {
+            "max": 1,
+            "different": 19,
+            "total": 589824
+          },
+          "view_neg": {
+            "max": 1,
+            "different": 37,
+            "total": 589824
+          },
+          "view_neg_half": {
+            "max": 1,
+            "different": 31,
+            "total": 589824
+          },
+          "view_pos": {
+            "max": 1,
+            "different": 18,
+            "total": 589824
+          },
+          "view_pos_half": {
+            "max": 1,
+            "different": 14,
+            "total": 589824
+          },
+          "color": {
+            "max": 1,
+            "different": 22,
+            "total": 589824
+          },
+          "color_half": {
+            "max": 1,
+            "different": 21,
+            "total": 589824
+          },
+          "cube": {
+            "max": 1,
+            "different": 23,
+            "total": 589824
+          },
+          "cube_half": {
+            "max": 1,
+            "different": 34,
+            "total": 589824
+          },
+          "grass": {
+            "max": 1,
+            "different": 26,
+            "total": 589824
+          },
+          "grass_half": {
+            "max": 1,
+            "different": 21,
+            "total": 589824
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "04_stanford_blue_sedan.jpg",
+        "sha256": "e06482af0ff64a7edb2f442627b15d20d1f5ec36fd19877bbb08cff4ea6af565",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "view_neg": 0.0,
+          "view_neg_half": 0.0,
+          "view_pos": 0.0,
+          "view_pos_half": 0.0,
+          "color": 0.0,
+          "color_half": 0.0,
+          "cube": 0.0,
+          "cube_half": 0.0,
+          "grass": 0.0,
+          "grass_half": 0.0
+        },
+        "previews": {
+          "w": {
+            "max": 1,
+            "different": 15,
+            "total": 589824
+          },
+          "wplus": {
+            "max": 1,
+            "different": 26,
+            "total": 589824
+          },
+          "base": {
+            "max": 1,
+            "different": 14,
+            "total": 589824
+          },
+          "view_neg": {
+            "max": 1,
+            "different": 28,
+            "total": 589824
+          },
+          "view_neg_half": {
+            "max": 1,
+            "different": 19,
+            "total": 589824
+          },
+          "view_pos": {
+            "max": 1,
+            "different": 23,
+            "total": 589824
+          },
+          "view_pos_half": {
+            "max": 1,
+            "different": 28,
+            "total": 589824
+          },
+          "color": {
+            "max": 1,
+            "different": 23,
+            "total": 589824
+          },
+          "color_half": {
+            "max": 1,
+            "different": 20,
+            "total": 589824
+          },
+          "cube": {
+            "max": 1,
+            "different": 12,
+            "total": 589824
+          },
+          "cube_half": {
+            "max": 1,
+            "different": 23,
+            "total": 589824
+          },
+          "grass": {
+            "max": 1,
+            "different": 20,
+            "total": 589824
+          },
+          "grass_half": {
+            "max": 1,
+            "different": 20,
+            "total": 589824
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "05_stanford_tan_sedan.jpg",
+        "sha256": "7a7e262c67168d732c2e11aee7470deeda8d75f68658e586987dc58a7ddd297c",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "view_neg": 0.0,
+          "view_neg_half": 0.0,
+          "view_pos": 0.0,
+          "view_pos_half": 0.0,
+          "color": 0.0,
+          "color_half": 0.0,
+          "cube": 0.0,
+          "cube_half": 0.0,
+          "grass": 0.0,
+          "grass_half": 0.0
+        },
+        "previews": {
+          "w": {
+            "max": 1,
+            "different": 16,
+            "total": 589824
+          },
+          "wplus": {
+            "max": 1,
+            "different": 28,
+            "total": 589824
+          },
+          "base": {
+            "max": 1,
+            "different": 16,
+            "total": 589824
+          },
+          "view_neg": {
+            "max": 1,
+            "different": 25,
+            "total": 589824
+          },
+          "view_neg_half": {
+            "max": 1,
+            "different": 29,
+            "total": 589824
+          },
+          "view_pos": {
+            "max": 1,
+            "different": 21,
+            "total": 589824
+          },
+          "view_pos_half": {
+            "max": 1,
+            "different": 19,
+            "total": 589824
+          },
+          "color": {
+            "max": 1,
+            "different": 25,
+            "total": 589824
+          },
+          "color_half": {
+            "max": 1,
+            "different": 18,
+            "total": 589824
+          },
+          "cube": {
+            "max": 1,
+            "different": 14,
+            "total": 589824
+          },
+          "cube_half": {
+            "max": 1,
+            "different": 22,
+            "total": 589824
+          },
+          "grass": {
+            "max": 1,
+            "different": 23,
+            "total": 589824
+          },
+          "grass_half": {
+            "max": 1,
+            "different": 18,
+            "total": 589824
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "input": "06_stanford_yellow_suv.jpg",
+        "sha256": "3a520ba48a206038856b3dd3d24fccef58ceb1f81078394891105d2df8126847",
+        "outputs": {
+          "w": 0.0,
+          "wplus": 0.0,
+          "base": 0.0,
+          "view_neg": 0.0,
+          "view_neg_half": 0.0,
+          "view_pos": 0.0,
+          "view_pos_half": 0.0,
+          "color": 0.0,
+          "color_half": 0.0,
+          "cube": 0.0,
+          "cube_half": 0.0,
+          "grass": 0.0,
+          "grass_half": 0.0
+        },
+        "previews": {
+          "w": {
+            "max": 1,
+            "different": 13,
+            "total": 589824
+          },
+          "wplus": {
+            "max": 1,
+            "different": 25,
+            "total": 589824
+          },
+          "base": {
+            "max": 1,
+            "different": 24,
+            "total": 589824
+          },
+          "view_neg": {
+            "max": 1,
+            "different": 44,
+            "total": 589824
+          },
+          "view_neg_half": {
+            "max": 1,
+            "different": 15,
+            "total": 589824
+          },
+          "view_pos": {
+            "max": 1,
+            "different": 30,
+            "total": 589824
+          },
+          "view_pos_half": {
+            "max": 1,
+            "different": 24,
+            "total": 589824
+          },
+          "color": {
+            "max": 1,
+            "different": 18,
+            "total": 589824
+          },
+          "color_half": {
+            "max": 1,
+            "different": 17,
+            "total": 589824
+          },
+          "cube": {
+            "max": 1,
+            "different": 32,
+            "total": 589824
+          },
+          "cube_half": {
+            "max": 1,
+            "different": 22,
+            "total": 589824
+          },
+          "grass": {
+            "max": 1,
+            "different": 23,
+            "total": 589824
+          },
+          "grass_half": {
+            "max": 1,
+            "different": 24,
+            "total": 589824
+          }
+        },
+        "forward": {
+          "0.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "0.5": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "1.0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ]
+  }
+}

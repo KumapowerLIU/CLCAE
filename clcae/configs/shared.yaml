@@ -1,0 +1,52 @@
+# Both released encoders use the same backbone and projection sizes.
+encoder_type: GradualStyleEncoder
+input_nc: 3
+label_nc: 0
+num_latent: 1
+image_embedding_dim: 512
+latent_embedding_dim: 512
+projection_dim: 512
+use_norm: true
+learn_in_w: true
+start_from_latent_avg: false
+load_pretrain_image_encoder: false
+checkpoint_path_image: null
+checkpoint_path_latent: null
+checkpoint_path_af: null
+train_decoder: false
+not_for_ww: false
+not_for_feature: false
+no_feature_attention: false
+no_w_attention: false
+no_res: false
+idx_k: null
+# Training and validation
+batch_size: 4
+test_batch_size: 4
+workers: 8
+test_workers: 2
+optim_name: ranger
+learning_rate: 0.0001
+max_steps: 500000
+image_interval: 100
+board_interval: 50
+val_interval: 2500
+save_interval: 5000
+global_step: null
+use_ddp: false
+# Per-branch reconstruction plus two shared terms
+l2_lambda: 1.0
+lpips_lambda: 0.2
+multi_scale_lpips: true
+contrastive_lambda: 1.0
+feature_matching_lambda: 0.01
+lpips_lambda_crop: 0.0
+l2_lambda_crop: 0.0
+w_norm_lambda: 0.0
+# Local paths, relative to the directory where the command is run
+ir_se50: weights/model_ir_se50.pth
+moco: weights/moco_v2_800ep_pretrain.pt
+alexnet_weights: null
+lpips_weights: null
+car_crop_marker: car_inversion
+encoder_init: legacy

@@ -1,0 +1,6 @@
+# Inversion values recorded by best_model_face2.pt
+output_size: 1024
+id_lambda: 0.1
+moco_lambda: 0.0
+landmark_lambda: 0.1  # Metadata only. There was no landmark term in calc_loss.
+checkpoint: best_model_face2.pt

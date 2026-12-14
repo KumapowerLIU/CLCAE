@@ -1,0 +1,38 @@
+{
+  "01_hyperstyle_silver_convertible.jpg": {
+    "repo": "yuval-alaluf/hyperstyle",
+    "url": "https://raw.githubusercontent.com/yuval-alaluf/hyperstyle/a723c7310312ca5b7f859340027f78e18965acbc/notebooks/images/car_image.jpg",
+    "sha256": "b9aadea0a6e750e3bdc38310049bd8dd0819c245fec3105ea4807e2dd7a6390a"
+  },
+  "02_restyle_red_coupe.jpg": {
+    "repo": "yuval-alaluf/restyle-encoder",
+    "url": "https://raw.githubusercontent.com/yuval-alaluf/restyle-encoder/5e80276228cc5d9e0a39a16119210ee49ce2c975/notebooks/images/car_img.jpg",
+    "sha256": "0fb18938073fea0c247914536dffd5485fc98efe8af65808ebf78497ef62e209"
+  },
+  "03_e4e_silver_suv.jpg": {
+    "repo": "omertov/encoder4editing",
+    "url": "https://raw.githubusercontent.com/omertov/encoder4editing/99ea50578695d2e8a1cf7259d8ee89b23eea942b/notebooks/images/car_img.jpg",
+    "sha256": "af9ae6cf3de915459ec1e339a7c8d7549a926d1dc3f32b14b8cee82f1a2433ab"
+  },
+  "04_stanford_blue_sedan.jpg": {
+    "dataset": "tanganke/stanford_cars",
+    "split": "test",
+    "row_idx": 5143,
+    "url": "https://huggingface.co/datasets/tanganke/stanford_cars/viewer/default/test?row=5143",
+    "sha256": "e06482af0ff64a7edb2f442627b15d20d1f5ec36fd19877bbb08cff4ea6af565"
+  },
+  "05_stanford_tan_sedan.jpg": {
+    "dataset": "tanganke/stanford_cars",
+    "split": "test",
+    "row_idx": 6822,
+    "url": "https://huggingface.co/datasets/tanganke/stanford_cars/viewer/default/test?row=6822",
+    "sha256": "7a7e262c67168d732c2e11aee7470deeda8d75f68658e586987dc58a7ddd297c"
+  },
+  "06_stanford_yellow_suv.jpg": {
+    "dataset": "tanganke/stanford_cars",
+    "split": "test",
+    "row_idx": 3,
+    "url": "https://huggingface.co/datasets/tanganke/stanford_cars/viewer/default/test?row=3",
+    "sha256": "3a520ba48a206038856b3dd3d24fccef58ceb1f81078394891105d2df8126847"
+  }
+}

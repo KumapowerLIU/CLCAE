@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clcae"
+version = "0.2.0"
+description = "Contrastive learning for StyleGAN inversion and editing"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.6", "torchvision>=0.21", "numpy>=1.24", "Pillow>=9.5",
+  "PyYAML>=6", "ninja>=1.11",
+]
+
+[project.optional-dependencies]
+demo = ["gradio>=5.20,<7"]
+test = ["pytest>=8", "ruff>=0.9"]
+
+[project.scripts]
+clcae = "clcae.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["clcae*"]
+
+[tool.setuptools.package-data]
+clcae = ["configs/*.yaml", "assets/*/*", "models/stylegan2/op/*.cpp", "models/stylegan2/op/*.cu"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["gpu: requires reference files, a CUDA GPU and the original CLCAE checkout"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

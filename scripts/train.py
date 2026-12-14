@@ -1,50 +1,83 @@
-"""
-This file runs the main training/val loop
-"""
+"""Run a CLCAE training stage with Python or torchrun."""
+
+import argparse
 import json
 import sys
-import pprint
-import random
-import numpy as np
-import torch
-import os
-sys.path.append(".")
-sys.path.append("..")
-from options.train_options import TrainOptions
-from training.contrastive_coach import ContrastiveCoach
-from training.inversion_coach import InversionCoach
+from pathlib import Path
 
-def init_seeds(seed=0, cuda_deterministic=True):
-    random.seed(seed)
-    np.random.seed(seed)
-    torch.manual_seed(seed)
+import yaml
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from clcae.config import DOMAINS, STAGES, load_config
 
 
-def main():
-    opts = TrainOptions().parse()
-    if opts.use_ddp:
-        rank = int(os.environ["LOCAL_RANK"])
+def setting(value):
+    key, sep, raw = value.partition("=")
+    if not sep or not key or not raw:
+        raise argparse.ArgumentTypeError("Expected key=value")
+    if key in {
+        "domain",
+        "stage",
+        "dataset_type",
+        "train_inversion",
+        "train_contrastive",
+        "use_ddp",
+    }:
+        raise argparse.ArgumentTypeError(f"{key} is derived from the stage or launch command")
+    try:
+        parsed = yaml.safe_load(raw)
+    except yaml.YAMLError as exc:
+        raise argparse.ArgumentTypeError(str(exc)) from exc
+    # YAML 1.1 leaves numbers such as 1e-4 as strings.
+    if isinstance(parsed, str) and "e" in raw.lower():
+        try:
+            parsed = float(raw)
+        except ValueError:
+            pass
+    if parsed is not None and not isinstance(parsed, (str, bool, float, int)):
+        raise argparse.ArgumentTypeError("Settings must be scalar values")
+    return key, parsed
 
-        init_seeds(seed=1 + rank)
-    else:
-        init_seeds(seed=0)
-    if os.path.exists(opts.exp_dir):
-        print('Oops... {} already exists'.format(opts.exp_dir))
-    else:
-        os.makedirs(opts.exp_dir, exist_ok=True)
 
-    opts_dict = vars(opts)
-    pprint.pprint(opts_dict)
-    with open(os.path.join(opts.exp_dir, 'opt.json'), 'w') as f:
-        json.dump(opts_dict, f, indent=4, sort_keys=True)
-    if opts.train_inversion:
-        coach = InversionCoach(opts)
-    elif opts.train_contrastive:
-        coach = ContrastiveCoach(opts)
-    else:
-        raise ValueError ('Please select the correct model type')
-    coach.train()
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--local-rank", "--local_rank", type=int, help=argparse.SUPPRESS)
+    parser.add_argument("--domain", required=True, choices=DOMAINS)
+    parser.add_argument("--stage", required=True, choices=STAGES)
+    parser.add_argument("--exp-dir", help="Defaults to runs/DOMAIN/STAGE")
+    parser.add_argument(
+        "--set",
+        type=setting,
+        metavar="KEY=VALUE",
+        action="append",
+        default=[],
+        help="Override a configuration value. Repeat for multiple settings.",
+    )
+    parser.add_argument("--resume", type=Path, help="Resume from a full checkpoints/last.pt")
+    parser.add_argument("--device", choices=("cpu", "cuda"), default="cuda")
+    parser.add_argument(
+        "--print-config",
+        action="store_true",
+        help="Show resolved settings and exit before loading data or models.",
+    )
+    args = parser.parse_args(argv)
+    overrides = dict(args.set)
+    if args.exp_dir:
+        overrides["exp_dir"] = args.exp_dir
+    try:
+        opts = load_config(args.domain, args.stage, overrides)
+    except ValueError as exc:
+        parser.error(str(exc))
+    if args.print_config:
+        print(json.dumps(vars(opts), indent=2))
+        return
+
+    from clcae.training import train
+
+    train(opts, args.stage, resume=args.resume, device=args.device)
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

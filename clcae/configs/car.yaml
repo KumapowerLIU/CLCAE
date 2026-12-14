@@ -1,0 +1,6 @@
+# Inversion values recorded by best_model_car.pt
+output_size: 512
+id_lambda: 0.0
+moco_lambda: 0.1
+landmark_lambda: 0.0
+checkpoint: best_model_car.pt
